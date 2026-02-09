@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاستشارات والأبحاث | FG 2071</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileOverlay"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav">
+            <div class="logo">FG 2071</div>
+            <ul class="nav-links">
+                <li><a href="index.html" title="الرئيسية">الرئيسية</a></li>
+                <li><a href="about.html" title="عن المنصة">عن المنصة</a></li>
+                <li><a href="programs.html" title="البرامج">البرامج</a></li>
+                <li><a href="consulting.html" class="active" title="الاستشارات">الاستشارات</a></li>
+                <li><a href="impact.html" title="رؤية 2071">رؤية 2071</a></li>
+                <li><a href="partnerships.html" title="الشراكات">الشراكات</a></li>
+                <li><a href="contact.html" title="تواصل معنا">تواصل معنا</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="section"
+        style="background: linear-gradient(135deg, var(--accent-color) 0%, var(--primary-color) 100%); color: white; padding: 140px 0 80px; text-align: center;">
+        <div class="container">
+            <h1 style="color: var(--secondary-color); font-size: 3rem; margin-bottom: 20px;">الاستشارات والدراسات
+                الاستراتيجية</h1>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto; opacity: 0.9;">بناء خارطة طريق للمؤسسات نحو
+                التميز في عصر الذكاء الاصطناعي والابتكار.</p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">ماذا نقدم للمؤسسات؟</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>الدراسات التحليلية</h4>
+                    <p>إعداد بحوث معمقة حول توجهات سوق العمل المستقبلية واحتياجات الكفاءات الوطنية.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-file-contract"></i></div>
+                    <h4>استشارات سياسات الابتكار</h4>
+                    <p>دعم المؤسسات في صياغة سياسات داخلية تعزز ثقافة الابتكار والإبداع.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>دعم التحول الرقمي</h4>
+                    <p>تقديم خبرات فنية لتسريع عملية التحول نحو الأنظمة الرقمية والذكية.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-robot"></i></div>
+                    <h4>تبني استراتيجيات الذكاء الاصطناعي</h4>
+                    <p>توجيه المؤسسات نحو التوظيف الأمثل لتقنيات الذكاء الاصطناعي لرفع كفاءة العمل.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Clients -->
+    <section class="section" style="background: var(--bg-white);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div>
+                    <h2>شركاؤنا المستهدفون</h2>
+                    <p style="margin-top: 20px;">نعمل جنباً إلى جنب مع الجهات التي تطمح لتكون في طليعة التطور الرقمي
+                        والابتكاري في الدولة.</p>
+                    <ul style="margin-top: 20px;">
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check"
+                                style="color: var(--primary-color); margin-left: 10px;"></i> الجهات الحكومية وشبه
+                            الحكومية</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check"
+                                style="color: var(--primary-color); margin-left: 10px;"></i> المؤسسات التعليمية
+                            والأكاديمية</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check"
+                                style="color: var(--primary-color); margin-left: 10px;"></i> قطاع الشركات الكبرى في
+                            المجال التقني</li>
+                        <li style="margin-bottom: 15px;"><i class="fas fa-check"
+                                style="color: var(--primary-color); margin-left: 10px;"></i> حاضنات الأعمال ومراكز
+                            الابتكار</li>
+                    </ul>
+                </div>
+                <div style="background: var(--bg-light); padding: 50px; border-radius: 30px; border: 1px solid #ddd;">
+                    <h3 style="margin-bottom: 30px;">طلب استشارة</h3>
+                    <form id="consultForm">
+                        <div class="form-group">
+                            <label>اسم المؤسسة / الجهة</label>
+                            <input type="text" class="form-control" placeholder="اسم الجهة" required>
+                        </div>
+                        <div class="form-group">
+                            <label>القطاع</label>
+                            <select class="form-control">
+                                <option>حكومي</option>
+                                <option>تعليمي</option>
+                                <option>خاص / تقني</option>
+                                <option>أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>نوع الاستشارة المطلوبة</label>
+                            <select class="form-control">
+                                <option>دراسات تحليلية</option>
+                                <option>سياسات الابتكار</option>
+                                <option>التحول الرقمي</option>
+                                <option>تبني الذكاء الاصطناعي</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>وصف التحدي / الحاجة</label>
+                            <textarea class="form-control" rows="3"
+                                placeholder="اشرح باختصار التحدي الذي تواجهونه"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button" style="width: 100%;">إرسال الطلب</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="text-align: center;">
+            <p>&copy; 2026 FG 2071 - جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
